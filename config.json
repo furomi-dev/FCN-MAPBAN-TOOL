@@ -1,0 +1,7 @@
+{
+    "discord_token": "TOKEN_HERE",
+    "admin_channel_id": null,
+    "category_name": "🎯 対戦マッチ",
+    "text_channel_prefix": "🆚match-",
+    "auto_create_channels": true
+}
